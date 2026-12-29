@@ -1,4 +1,9 @@
-Add any armor/weapon to Humans
+Original mod made by CoconutQualityModding, permission has been granted for me to port this mod to NeoForge 1.21.1. This port has been done using ai, however unlike other ai slop creators, all mechanics and features in this mod have been tested to confirm everything works as intended.
+
+
+
+
+How to add any armor/weapon to Humans
 
 Do this by making a datapack, follow these easy steps:
 
